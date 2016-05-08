@@ -4,13 +4,13 @@
 ### Update PHP binary
 Download the PHP binary for your OS:
 
-Windows
-OS X
-CentOS
-Linux
-Linux ARM
-Android
-Raspbian
+[Windows](https://bintray.com/pocketmine/PocketMine/Windows-PHP-Binaries/view#files)
+[OS X](https://bintray.com/pocketmine/PocketMine/Unix-PHP-Binaries/view#files)
+[CentOS](https://bintray.com/pocketmine/PocketMine/Unix-PHP-Binaries/view#files)
+[Linux](https://bintray.com/pocketmine/PocketMine/Unix-PHP-Binaries/view#files)
+[Linux ARM](https://bintray.com/pocketmine/PocketMine/Unix-PHP-Binaries/view#files)
+[Android](https://bintray.com/pocketmine/PocketMine/Unix-PHP-Binaries/view#files)
+[Raspbian](https://bintray.com/pocketmine/PocketMine/Unix-PHP-Binaries/view#files)
 
 ### Update ImagicalMine
 Download the phar matching your MCPE version from here.
