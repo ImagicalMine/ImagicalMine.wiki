@@ -5,13 +5,13 @@ Use the [installer](https://github.com/ImagicalCorp/ImagicalMine/releases/downlo
 ### Installing on Linux or OS X
 Use ```curl``` or ```wget``` to install ImagicalMine using the following command.
 
-curl -sL http://get.imagicalmine.net | bash
-wget -q -O - http://get.imagicalmine.net | bash
+```curl -sL http://get.imagicalmine.net | bash```
+```wget -q -O - http://get.imagicalmine.net | bash```
 
 Follow the instructions when the installer starts to install ImagicalMine. It will also install the latest version of ImagicalMine.
 
 ### Starting for the first time
-Now you should be able to start ImagicalMine. The first time it starts with a set-up wizard. If you're on Linux or OS X, this can be disabled by running ./start.sh --no-wizard. If you're on Windows, you can skip it later!
+Now you should be able to start ImagicalMine. The first time it starts with a set-up wizard. If you're on Linux or OS X, this can be disabled by running ```./start.sh --no-wizard```. If you're on Windows, you can skip it later!
 
 ```
 [*] ImagicalMine set-up wizard
