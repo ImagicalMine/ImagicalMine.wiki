@@ -1,4 +1,4 @@
-#?![ImagicalMine](http://i.imgur.com/6Hlm8mn.gif)
+# ![ImagicalMine](http://i.imgur.com/6Hlm8mn.gif)
 ImagicalMine, a third-party build of PocketMine-MP, is a server software for MCPE. It has a Plugin API that enables a developer to extend it and add new features, or change default ones.
 
 ### Supported features
