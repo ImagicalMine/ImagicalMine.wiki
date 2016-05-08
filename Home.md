@@ -1,6 +1,7 @@
+#?![ImagicalMine](http://i.imgur.com/6Hlm8mn.gif)
 ImagicalMine, a third-party build of PocketMine-MP, is a server software for MCPE. It has a Plugin API that enables a developer to extend it and add new features, or change default ones.
 
-Supported features
+### Supported features
 - Get all your friends in one server. Or run a public server.
 - Disables flying, item hack, running & more. With an On/Off switch.
 - Extend the game in the way you want, add awesome features.
